@@ -9,9 +9,9 @@ This integration is optional. When Dxcufgb's Debug Recorder is installed and the
 - `dnd5e`, `libWrapper`, `responsibleGM`, `isGM`
 - `patches`: `libWrapper`, `manual`, `missing`, `movingNow`
 - `activeScenes`
-- `viewedScene` (null when no scene is viewed): `active`, `round`, `paused`, `phase` (`inactive` / `combat` / `paused` / `limited`), `combatRunning`, `participants`, dashes taken this round (`action`, `bonus`), `bonusAvailable`, `outOfMovement`, `unknownSpeed`
+- `viewedScene` (null when no scene is viewed): `active`, `round`, `paused`, `phase` (`inactive` / `combat` / `paused` / `limited`), `combatRunning`, `participants`, dashes taken this round (`action`, `bonus`), `bonusAvailable`, `outOfMovement`, `spent` (flagged out of movement), `unknownSpeed`
 - `dashPromptsPending`, `panelOpen`, `autoOpenPanel`
 
-**Breadcrumbs:** `mode.start`, `mode.end`, `mode.pause`, `round.next`, `limit.cut`, `limit.error`, `dash.prompt`, `dash.choice`, `dash.take`, `combat.resume`, `app.render`
+**Breadcrumbs:** `mode.start`, `mode.end`, `mode.pause`, `round.next`, `limit.cut`, `limit.error`, `dash.prompt`, `dash.choice`, `dash.take`, `movement.spent`, `combat.resume`, `app.render`
 
 `limit.cut` fires on the moving player's client, so it only appears once the recorder collects from player clients (planned for v0.2).
